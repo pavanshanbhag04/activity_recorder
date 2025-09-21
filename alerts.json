@@ -1,0 +1,1370 @@
+[
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 3,
+      "riskScore": 40
+    },
+    "timestamp": 1758481451178
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 4,
+      "riskScore": 55
+    },
+    "timestamp": 1758481451254
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 5,
+      "riskScore": 70
+    },
+    "timestamp": 1758481451319
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 6,
+      "riskScore": 85
+    },
+    "timestamp": 1758481451394
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 7,
+      "riskScore": 100
+    },
+    "timestamp": 1758481451470
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 8,
+      "riskScore": 100
+    },
+    "timestamp": 1758481451547
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 9,
+      "riskScore": 100
+    },
+    "timestamp": 1758481451674
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 10,
+      "riskScore": 100
+    },
+    "timestamp": 1758481451751
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 11,
+      "riskScore": 100
+    },
+    "timestamp": 1758481451828
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 12,
+      "riskScore": 100
+    },
+    "timestamp": 1758481451892
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 13,
+      "riskScore": 100
+    },
+    "timestamp": 1758481451957
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 14,
+      "riskScore": 100
+    },
+    "timestamp": 1758481452033
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 15,
+      "riskScore": 100
+    },
+    "timestamp": 1758481452107
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 16,
+      "riskScore": 100
+    },
+    "timestamp": 1758481452170
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 17,
+      "riskScore": 100
+    },
+    "timestamp": 1758481452236
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 18,
+      "riskScore": 100
+    },
+    "timestamp": 1758481452301
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 20,
+      "riskScore": 100
+    },
+    "timestamp": 1758481452690
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 20,
+      "riskScore": 100
+    },
+    "timestamp": 1758481454219
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 20,
+      "riskScore": 100
+    },
+    "timestamp": 1758481454226
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 20,
+      "riskScore": 100
+    },
+    "timestamp": 1758481455240
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 20,
+      "riskScore": 100
+    },
+    "timestamp": 1758481456159
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 20,
+      "riskScore": 100
+    },
+    "timestamp": 1758481463913
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 20,
+      "riskScore": 100
+    },
+    "timestamp": 1758481464087
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 20,
+      "riskScore": 100
+    },
+    "timestamp": 1758481464154
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 21,
+      "riskScore": 100
+    },
+    "timestamp": 1758481464218
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 22,
+      "riskScore": 100
+    },
+    "timestamp": 1758481464234
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 23,
+      "riskScore": 100
+    },
+    "timestamp": 1758481464373
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 24,
+      "riskScore": 100
+    },
+    "timestamp": 1758481464420
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 25,
+      "riskScore": 100
+    },
+    "timestamp": 1758481464509
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 26,
+      "riskScore": 100
+    },
+    "timestamp": 1758481464526
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 27,
+      "riskScore": 100
+    },
+    "timestamp": 1758481464601
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 28,
+      "riskScore": 100
+    },
+    "timestamp": 1758481464620
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 29,
+      "riskScore": 100
+    },
+    "timestamp": 1758481464707
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 30,
+      "riskScore": 100
+    },
+    "timestamp": 1758481464770
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 31,
+      "riskScore": 100
+    },
+    "timestamp": 1758481464786
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 32,
+      "riskScore": 100
+    },
+    "timestamp": 1758481464868
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 33,
+      "riskScore": 100
+    },
+    "timestamp": 1758481464944
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 34,
+      "riskScore": 100
+    },
+    "timestamp": 1758481465024
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 35,
+      "riskScore": 100
+    },
+    "timestamp": 1758481465093
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 36,
+      "riskScore": 100
+    },
+    "timestamp": 1758481465159
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 37,
+      "riskScore": 100
+    },
+    "timestamp": 1758481465175
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 38,
+      "riskScore": 100
+    },
+    "timestamp": 1758481465252
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 39,
+      "riskScore": 100
+    },
+    "timestamp": 1758481465322
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 40,
+      "riskScore": 100
+    },
+    "timestamp": 1758481465368
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 41,
+      "riskScore": 100
+    },
+    "timestamp": 1758481465599
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 42,
+      "riskScore": 100
+    },
+    "timestamp": 1758481465728
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 43,
+      "riskScore": 100
+    },
+    "timestamp": 1758481465776
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 44,
+      "riskScore": 100
+    },
+    "timestamp": 1758481465855
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 45,
+      "riskScore": 100
+    },
+    "timestamp": 1758481465949
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 46,
+      "riskScore": 100
+    },
+    "timestamp": 1758481466014
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 47,
+      "riskScore": 100
+    },
+    "timestamp": 1758481466132
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 48,
+      "riskScore": 100
+    },
+    "timestamp": 1758481466209
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 48,
+      "riskScore": 100
+    },
+    "timestamp": 1758481468227
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 48,
+      "riskScore": 100
+    },
+    "timestamp": 1758481469869
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 48,
+      "riskScore": 100
+    },
+    "timestamp": 1758481473817
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 48,
+      "riskScore": 100
+    },
+    "timestamp": 1758481510777
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 48,
+      "riskScore": 100
+    },
+    "timestamp": 1758481531249
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 48,
+      "riskScore": 100
+    },
+    "timestamp": 1758481531651
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 48,
+      "riskScore": 100
+    },
+    "timestamp": 1758481572903
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 48,
+      "riskScore": 100
+    },
+    "timestamp": 1758481574880
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 48,
+      "riskScore": 100
+    },
+    "timestamp": 1758481577768
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 48,
+      "riskScore": 100
+    },
+    "timestamp": 1758481577776
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 48,
+      "riskScore": 100
+    },
+    "timestamp": 1758481578880
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 48,
+      "riskScore": 100
+    },
+    "timestamp": 1758481578897
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 48,
+      "riskScore": 100
+    },
+    "timestamp": 1758481580590
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 48,
+      "riskScore": 100
+    },
+    "timestamp": 1758481580599
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 48,
+      "riskScore": 100
+    },
+    "timestamp": 1758481582719
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 48,
+      "riskScore": 100
+    },
+    "timestamp": 1758481582736
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 50,
+      "riskScore": 100
+    },
+    "timestamp": 1758481584502
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 50,
+      "riskScore": 100
+    },
+    "timestamp": 1758481591614
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 50,
+      "riskScore": 100
+    },
+    "timestamp": 1758481591675
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 51,
+      "riskScore": 100
+    },
+    "timestamp": 1758481591743
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 52,
+      "riskScore": 100
+    },
+    "timestamp": 1758481591819
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 53,
+      "riskScore": 100
+    },
+    "timestamp": 1758481591896
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 54,
+      "riskScore": 100
+    },
+    "timestamp": 1758481591965
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 55,
+      "riskScore": 100
+    },
+    "timestamp": 1758481592030
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 56,
+      "riskScore": 100
+    },
+    "timestamp": 1758481592096
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 57,
+      "riskScore": 100
+    },
+    "timestamp": 1758481592162
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 58,
+      "riskScore": 100
+    },
+    "timestamp": 1758481592230
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 59,
+      "riskScore": 100
+    },
+    "timestamp": 1758481592296
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 60,
+      "riskScore": 100
+    },
+    "timestamp": 1758481592363
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 61,
+      "riskScore": 100
+    },
+    "timestamp": 1758481592430
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 62,
+      "riskScore": 100
+    },
+    "timestamp": 1758481592499
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 63,
+      "riskScore": 100
+    },
+    "timestamp": 1758481592568
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 64,
+      "riskScore": 100
+    },
+    "timestamp": 1758481592646
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 65,
+      "riskScore": 100
+    },
+    "timestamp": 1758481592712
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 66,
+      "riskScore": 100
+    },
+    "timestamp": 1758481592785
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 67,
+      "riskScore": 100
+    },
+    "timestamp": 1758481592850
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 68,
+      "riskScore": 100
+    },
+    "timestamp": 1758481592916
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 70,
+      "riskScore": 100
+    },
+    "timestamp": 1758481594379
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 70,
+      "riskScore": 100
+    },
+    "timestamp": 1758481595589
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 70,
+      "riskScore": 100
+    },
+    "timestamp": 1758481601638
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 70,
+      "riskScore": 100
+    },
+    "timestamp": 1758481606280
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 70,
+      "riskScore": 100
+    },
+    "timestamp": 1758481613786
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 70,
+      "riskScore": 100
+    },
+    "timestamp": 1758481614337
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 70,
+      "riskScore": 100
+    },
+    "timestamp": 1758481616782
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 70,
+      "riskScore": 100
+    },
+    "timestamp": 1758481617381
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 70,
+      "riskScore": 100
+    },
+    "timestamp": 1758481619234
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 70,
+      "riskScore": 100
+    },
+    "timestamp": 1758481619722
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 70,
+      "riskScore": 100
+    },
+    "timestamp": 1758481621371
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 70,
+      "riskScore": 100
+    },
+    "timestamp": 1758481712348
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 70,
+      "riskScore": 100
+    },
+    "timestamp": 1758481725697
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 70,
+      "riskScore": 100
+    },
+    "timestamp": 1758481725754
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 71,
+      "riskScore": 100
+    },
+    "timestamp": 1758481725771
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 73,
+      "riskScore": 100
+    },
+    "timestamp": 1758481725958
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 75,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726007
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 76,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726024
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 77,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726076
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 78,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726086
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 79,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726127
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 80,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726160
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 81,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726169
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 82,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726270
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 83,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726279
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 84,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726343
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 85,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726363
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 86,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726434
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 87,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726451
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 88,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726483
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 89,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726555
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 90,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726602
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 91,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726618
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 92,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726633
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 93,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726687
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 94,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726703
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 95,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726720
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 96,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726776
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 97,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726800
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 98,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726874
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 99,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726886
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 100,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726914
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 101,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726960
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 102,
+      "riskScore": 100
+    },
+    "timestamp": 1758481726989
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 103,
+      "riskScore": 100
+    },
+    "timestamp": 1758481727043
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 104,
+      "riskScore": 100
+    },
+    "timestamp": 1758481727073
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 105,
+      "riskScore": 100
+    },
+    "timestamp": 1758481727115
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 106,
+      "riskScore": 100
+    },
+    "timestamp": 1758481727147
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 107,
+      "riskScore": 100
+    },
+    "timestamp": 1758481727159
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 108,
+      "riskScore": 100
+    },
+    "timestamp": 1758481727173
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 109,
+      "riskScore": 100
+    },
+    "timestamp": 1758481727189
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 110,
+      "riskScore": 100
+    },
+    "timestamp": 1758481727202
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 111,
+      "riskScore": 100
+    },
+    "timestamp": 1758481727218
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 111,
+      "riskScore": 100
+    },
+    "timestamp": 1758481728895
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 111,
+      "riskScore": 100
+    },
+    "timestamp": 1758481729598
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 111,
+      "riskScore": 100
+    },
+    "timestamp": 1758481730960
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 111,
+      "riskScore": 100
+    },
+    "timestamp": 1758481731670
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 111,
+      "riskScore": 100
+    },
+    "timestamp": 1758481731679
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 111,
+      "riskScore": 100
+    },
+    "timestamp": 1758481748717
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 111,
+      "riskScore": 100
+    },
+    "timestamp": 1758481750902
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 111,
+      "riskScore": 100
+    },
+    "timestamp": 1758481761430
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 111,
+      "riskScore": 100
+    },
+    "timestamp": 1758481769199
+  },
+  {
+    "sessionId": "session_1758481413771_1c2f1vh6j",
+    "alertType": "CRITICAL_THRESHOLD_EXCEEDED",
+    "details": {
+      "criticalDetections": 111,
+      "riskScore": 100
+    },
+    "timestamp": 1758481770812
+  }
+]
